@@ -1,3 +1,4 @@
+<!--
 # Azure SSO Application
 
 Standalone SSO app with Azure AD authentication, Node.js backend, and React frontend.
@@ -45,3 +46,4 @@ npm run dev
 - Backend: Node.js, Express, JWT, Passport
 - Frontend: React, Vite, MSAL, React Router
 - Auth: Azure AD, Microsoft Graph API
+-->

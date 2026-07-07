@@ -1,5 +1,7 @@
-# Azure AD User Location/Region Data
+<!--
 
+# Azure AD User Location/Region Data
+ 
 ## Overview
 
 The application now retrieves user location and region information from Azure Active Directory via Microsoft Graph API.
@@ -178,3 +180,4 @@ If you need more detailed location data:
 - [Microsoft Graph User Resource](https://learn.microsoft.com/en-us/graph/api/resources/user)
 - [ISO 3166-1 alpha-2 Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 - [Azure AD User Profile Properties](https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-users-profile-azure-portal)
+-->

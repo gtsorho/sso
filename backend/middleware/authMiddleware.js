@@ -2,11 +2,11 @@ const passport = require('passport');
 const { BearerStrategy } = require('passport-azure-ad');
 
 const options = {
-  identityMetadata: `https://login.microsoftonline.com/${process.env.TENANT_ID}/.well-known/openid-configuration`,
-  clientID: process.env.CLIENT_ID,
+  identityMetadata: `https://login.microsoftonline.com/${process.env.AZURE_TENANT_ID}/.well-known/openid-configuration`,
+  clientID: process.env.AZURE_CLIENT_ID,
   audience: [
-    `api://${process.env.CLIENT_ID}`,
-    process.env.CLIENT_ID,
+    `api://${process.env.AZURE_CLIENT_ID}`,
+    process.env.AZURE_CLIENT_ID,
   ],
   validateIssuer: true,
   loggingLevel: 'info',

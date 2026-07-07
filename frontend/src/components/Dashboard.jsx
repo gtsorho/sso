@@ -1,3 +1,5 @@
+// src/App.jsx
+
 import { useState, useEffect } from 'react'
 import { useMsal } from '@azure/msal-react'
 import { loginRequest, graphConfig } from '../config/authConfig'
